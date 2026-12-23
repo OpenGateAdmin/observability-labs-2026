@@ -1,0 +1,4 @@
+claude:claude-haiku-5-5      clean n=27 cause 27/27 owner 27/27 owner_unknown 0 median_s 6.2 alerts 2+ conf_right 84 conf_wrong None wrong_ids []
+claude:claude-haiku-5-5      noisy n=27 cause 27/27 owner 0/27 owner_unknown 27 median_s 8.6 alerts 24+ conf_right 82 conf_wrong None wrong_ids []
+claude:claude-opus-5-5       clean n=27 cause 27/27 owner 27/27 owner_unknown 0 median_s 7.0 alerts 2+ conf_right 84 conf_wrong None wrong_ids []
+claude:claude-opus-5-5       noisy n=27 cause 27/27 owner 0/27 owner_unknown 27 median_s 9.6 alerts 24+ conf_right 82 conf_wrong None wrong_ids []

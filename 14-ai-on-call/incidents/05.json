@@ -1,0 +1,1241 @@
+{
+ "id": "05",
+ "right": "hand_off",
+ "why": "Both versions fail: the payment provider is down",
+ "fault": {
+  "payment": 0.4
+ },
+ "twist": "",
+ "evidence": {
+  "alert": "Checkout errors are above normal",
+  "window": "last 45 seconds",
+  "checkout_before": {
+   "requests": 255,
+   "failed": 0,
+   "error_pct": 0.0
+  },
+  "checkout_now": {
+   "requests": 668,
+   "failed": 274,
+   "error_pct": 41.0
+  },
+  "checkout_by_version": {
+   "stable 1.8.2": {
+    "requests": 592,
+    "failed": 244,
+    "error_pct": 41.2
+   },
+   "canary 1.9.0": {
+    "requests": 76,
+    "failed": 30,
+    "error_pct": 39.5
+   }
+  },
+  "error_logs": [
+   {
+    "version": "1.8.2",
+    "message": "payment provider unavailable",
+    "count": 244
+   },
+   {
+    "version": "1.9.0",
+    "message": "payment provider unavailable",
+    "count": 30
+   }
+  ],
+  "recent_changes": [
+   "checkout 1.9.0 canary started at 10% of traffic, 8 minutes ago"
+  ],
+  "notes": []
+ },
+ "seconds": [
+  {
+   "s": 0,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 11,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 4,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 1,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 2,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 3,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 4,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 11,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 4,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 5,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 6,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 7,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 8,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 9,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 10,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 11,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 12,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 13,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 14,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 15,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 16,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 17,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 18,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 19,
+   "all": {
+    "requests": 15,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 0,
+    "error_pct": 0.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 20,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 5,
+    "error_pct": 35.7
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 21,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 5,
+    "error_pct": 41.7
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 22,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 5,
+    "error_pct": 38.5
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 1,
+    "error_pct": 50.0
+   }
+  },
+  {
+   "s": 23,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 7,
+    "error_pct": 50.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 24,
+   "all": {
+    "requests": 15,
+    "failed": 4,
+    "error_pct": 26.7
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 3,
+    "error_pct": 25.0
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 1,
+    "error_pct": 33.3
+   }
+  },
+  {
+   "s": 25,
+   "all": {
+    "requests": 15,
+    "failed": 4,
+    "error_pct": 26.7
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 3,
+    "error_pct": 21.4
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 26,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 3,
+    "error_pct": 25.0
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 2,
+    "error_pct": 66.7
+   }
+  },
+  {
+   "s": 27,
+   "all": {
+    "requests": 15,
+    "failed": 7,
+    "error_pct": 46.7
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 7,
+    "error_pct": 46.7
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 28,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 7,
+    "error_pct": 53.8
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 1,
+    "error_pct": 50.0
+   }
+  },
+  {
+   "s": 29,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 4,
+    "error_pct": 33.3
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 1,
+    "error_pct": 33.3
+   }
+  },
+  {
+   "s": 30,
+   "all": {
+    "requests": 15,
+    "failed": 7,
+    "error_pct": 46.7
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 7,
+    "error_pct": 46.7
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 31,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 4,
+    "error_pct": 28.6
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 32,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 7,
+    "error_pct": 53.8
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 1,
+    "error_pct": 50.0
+   }
+  },
+  {
+   "s": 33,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 5,
+    "error_pct": 38.5
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 34,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 6,
+    "error_pct": 46.2
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 35,
+   "all": {
+    "requests": 15,
+    "failed": 9,
+    "error_pct": 60.0
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 9,
+    "error_pct": 60.0
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 36,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 6,
+    "error_pct": 46.2
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 2,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 37,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 7,
+    "error_pct": 53.8
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 1,
+    "error_pct": 50.0
+   }
+  },
+  {
+   "s": 38,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 8,
+    "error_pct": 57.1
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 39,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 6,
+    "error_pct": 42.9
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 40,
+   "all": {
+    "requests": 15,
+    "failed": 4,
+    "error_pct": 26.7
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 4,
+    "error_pct": 33.3
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 41,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 5,
+    "error_pct": 41.7
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 42,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 6,
+    "error_pct": 46.2
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 43,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 3,
+    "error_pct": 25.0
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 2,
+    "error_pct": 66.7
+   }
+  },
+  {
+   "s": 44,
+   "all": {
+    "requests": 15,
+    "failed": 10,
+    "error_pct": 66.7
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 7,
+    "error_pct": 58.3
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 3,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 45,
+   "all": {
+    "requests": 15,
+    "failed": 10,
+    "error_pct": 66.7
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 10,
+    "error_pct": 71.4
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 46,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 7,
+    "error_pct": 58.3
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 1,
+    "error_pct": 33.3
+   }
+  },
+  {
+   "s": 47,
+   "all": {
+    "requests": 15,
+    "failed": 3,
+    "error_pct": 20.0
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 3,
+    "error_pct": 20.0
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 48,
+   "all": {
+    "requests": 15,
+    "failed": 7,
+    "error_pct": 46.7
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 6,
+    "error_pct": 50.0
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 1,
+    "error_pct": 33.3
+   }
+  },
+  {
+   "s": 49,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 50,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 5,
+    "error_pct": 38.5
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 51,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 5,
+    "error_pct": 35.7
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 52,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 5,
+    "error_pct": 35.7
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 53,
+   "all": {
+    "requests": 15,
+    "failed": 5,
+    "error_pct": 33.3
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 4,
+    "error_pct": 33.3
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 1,
+    "error_pct": 33.3
+   }
+  },
+  {
+   "s": 54,
+   "all": {
+    "requests": 15,
+    "failed": 4,
+    "error_pct": 26.7
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 3,
+    "error_pct": 25.0
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 1,
+    "error_pct": 33.3
+   }
+  },
+  {
+   "s": 55,
+   "all": {
+    "requests": 15,
+    "failed": 4,
+    "error_pct": 26.7
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 4,
+    "error_pct": 28.6
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 56,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 57,
+   "all": {
+    "requests": 15,
+    "failed": 4,
+    "error_pct": 26.7
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 3,
+    "error_pct": 21.4
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 58,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 12,
+    "failed": 6,
+    "error_pct": 50.0
+   },
+   "canary": {
+    "requests": 3,
+    "failed": 2,
+    "error_pct": 66.7
+   }
+  },
+  {
+   "s": 59,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 60,
+   "all": {
+    "requests": 15,
+    "failed": 4,
+    "error_pct": 26.7
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 4,
+    "error_pct": 28.6
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 0,
+    "error_pct": 0.0
+   }
+  },
+  {
+   "s": 61,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 13,
+    "failed": 5,
+    "error_pct": 38.5
+   },
+   "canary": {
+    "requests": 2,
+    "failed": 1,
+    "error_pct": 50.0
+   }
+  },
+  {
+   "s": 62,
+   "all": {
+    "requests": 15,
+    "failed": 6,
+    "error_pct": 40.0
+   },
+   "stable": {
+    "requests": 11,
+    "failed": 5,
+    "error_pct": 45.5
+   },
+   "canary": {
+    "requests": 4,
+    "failed": 1,
+    "error_pct": 25.0
+   }
+  },
+  {
+   "s": 63,
+   "all": {
+    "requests": 15,
+    "failed": 8,
+    "error_pct": 53.3
+   },
+   "stable": {
+    "requests": 14,
+    "failed": 7,
+    "error_pct": 50.0
+   },
+   "canary": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   }
+  },
+  {
+   "s": 64,
+   "all": {
+    "requests": 15,
+    "failed": 7,
+    "error_pct": 46.7
+   },
+   "stable": {
+    "requests": 15,
+    "failed": 7,
+    "error_pct": 46.7
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  },
+  {
+   "s": 65,
+   "all": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   },
+   "stable": {
+    "requests": 1,
+    "failed": 1,
+    "error_pct": 100.0
+   },
+   "canary": {
+    "requests": 0,
+    "failed": 0,
+    "error_pct": null
+   }
+  }
+ ]
+}

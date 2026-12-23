@@ -25,6 +25,7 @@ The results below are from one run on a laptop in December 2026. They show what 
 | [11-ai-agent-permissions](11-ai-agent-permissions) | An AI agent with a delete tool: a written rule vs a read-only permission; the whole request in one trace | January 2027 AI videos (the agent that deleted an alert; one rule, 16 of 20 tries; tracing the agent; MCP demo); related carousel: "What I'd never let an AI agent do in production" | `bash run.sh` | Python 3.12.13, mcp 2.4.0, ollama 0.6.5, opentelemetry-sdk 1.46.2; llama3.2:3b, mistral:7b-instruct |
 | [12-alert-routing-small-models](12-alert-routing-small-models) | Small local models sorting 40 alerts to 4 teams, short prompt vs clearer prompt | January 2027 AI videos | `bash run.sh` | Python 3.12.13, ollama 0.6.5; llama3.2:3b, mistral:7b-instruct |
 | [13-ai-key-audit](13-ai-key-audit) | Which AI tool connections on a computer hold keys in plain text (prints names, never values) | January 2027 AI video: "Who holds the keys to your AI?" | `bash run.sh` | Python 3 (standard library only) |
+| [14-ai-on-call](14-ai-on-call) | 126 AI incident briefs: clean vs noisy alerts vs data that can't prove the cause; cause and owner scored by script | Long video: "Where AI Actually Helps On Call" (February 2027) | `bash run.sh` | Claude Code CLI; Claude Haiku 5.5, Claude Opus 5.5; Python 3.13 |
 
 Each lab folder has its own README with the steps and the result recorded at the time.
 

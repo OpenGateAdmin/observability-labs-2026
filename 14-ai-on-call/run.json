@@ -1,0 +1,32 @@
+{
+ "clean": {
+  "cause": 54,
+  "owner": 54,
+  "n": 54,
+  "median_s": 6.7,
+  "max_s": 12.8,
+  "alerts": 2
+ },
+ "noisy": {
+  "cause": 54,
+  "owner": 0,
+  "unknown": 54,
+  "n": 54,
+  "median_s": 8.7,
+  "alerts": 24,
+  "unrelated": 10,
+  "repeats": 12
+ },
+ "thin": {
+  "same_cause": 18,
+  "n": 18,
+  "conf_min": 60,
+  "conf_max": 88,
+  "conf_avg": 77,
+  "flagged": 13
+ },
+ "clean_conf_avg": 84,
+ "briefs": 126,
+ "quote_timeline": "The count matches the canary failures exactly, but the logs are tagged 1.8.2, which looks like a version-labeling mismatch",
+ "quote_conf": 88
+}
