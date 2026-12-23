@@ -1,0 +1,113 @@
+{
+ "installed": {
+  "checks": 6,
+  "passed": 6
+ },
+ "orders_before": {
+  "a": [
+   50,
+   0
+  ],
+  "b": [
+   0,
+   50
+  ]
+ },
+ "checker_before": [
+  [
+   "orders-a",
+   "db",
+   5432,
+   "PASS",
+   ""
+  ],
+  [
+   "orders-a",
+   "cache",
+   6379,
+   "PASS",
+   ""
+  ],
+  [
+   "orders-a",
+   "directory",
+   389,
+   "PASS",
+   ""
+  ],
+  [
+   "orders-a",
+   "payapi",
+   8443,
+   "PASS",
+   ""
+  ],
+  [
+   "orders-b",
+   "db",
+   5432,
+   "FAIL",
+   "port closed"
+  ],
+  [
+   "orders-b",
+   "cache",
+   6379,
+   "FAIL",
+   "name does not resolve"
+  ],
+  [
+   "orders-b",
+   "directory",
+   389,
+   "PASS",
+   ""
+  ],
+  [
+   "orders-b",
+   "payapi",
+   8443,
+   "PASS",
+   ""
+  ]
+ ],
+ "targets_before": 1,
+ "targets_after": 2,
+ "quiet_min": 18,
+ "payapi_stopped_min": 16,
+ "alerts_before": 0,
+ "orders_after": {
+  "a": [
+   50,
+   0
+  ],
+  "b": [
+   50,
+   0
+  ]
+ },
+ "alert_after_s": 42,
+ "alerts_after": [
+  [
+   "orders-oncall",
+   "OrdersDependencyDown",
+   "site-a"
+  ],
+  [
+   "orders-oncall",
+   "OrdersDependencyDown",
+   "site-b"
+  ],
+  [
+   "orders-oncall",
+   "OrdersFailing",
+   "site-a"
+  ],
+  [
+   "orders-oncall",
+   "OrdersFailing",
+   "site-b"
+  ]
+ ],
+ "date": "December 21, 2026"
+}

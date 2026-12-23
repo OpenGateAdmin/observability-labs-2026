@@ -1,0 +1,12 @@
+groups:
+- name: t
+  rules:
+  - alert: TrafficDropped
+    expr: sum(rate(http_requests_total{job="checkout"}[2m])) < 1
+    for: 2m
+  - alert: CheckoutMissing
+    expr: absent(up{job="checkout"})
+    for: 2m
+  - alert: CheckoutDown
+    expr: up{job="checkout"} == 0
+    for: 2m

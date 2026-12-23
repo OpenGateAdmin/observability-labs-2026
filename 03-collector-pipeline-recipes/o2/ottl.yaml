@@ -1,0 +1,9 @@
+receivers: {otlp: {protocols: {http: {endpoint: 0.0.0.0:4318}}}}
+processors:
+  transform:
+    error_mode: ignore
+    trace_statements:
+      - set(span.attributes["http.request.method"], span.attributes["http.method"]) where span.attributes["http.method"] != nil
+      - delete_key(span.attributes, "http.method")
+exporters: {debug: {verbosity: detailed}}
+service: {pipelines: {traces: {receivers: [otlp], processors: [transform], exporters: [debug]}}}

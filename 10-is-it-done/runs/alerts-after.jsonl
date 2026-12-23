@@ -1,0 +1,4 @@
+{"t": 1797843809.4716396, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersDependencyDown", "labels": {"alertname": "OrdersDependencyDown", "dep": "payapi", "instance": "orders-a:8080", "job": "orders", "service": "orders", "site": "site-a"}}
+{"t": 1797843809.4823735, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersDependencyDown", "labels": {"alertname": "OrdersDependencyDown", "dep": "payapi", "instance": "orders-b:8080", "job": "orders", "service": "orders", "site": "site-b"}}
+{"t": 1797843809.4943762, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersFailing", "labels": {"alertname": "OrdersFailing", "service": "orders", "site": "site-a"}}
+{"t": 1797843809.5026069, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersFailing", "labels": {"alertname": "OrdersFailing", "service": "orders", "site": "site-b"}}

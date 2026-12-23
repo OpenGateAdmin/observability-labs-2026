@@ -1,0 +1,65 @@
+{
+ "llama3.2:3b": {
+  "right": 32,
+  "of": 40,
+  "seconds": 5.1,
+  "tokens_in": 4724,
+  "tokens_out": 124,
+  "missed": [
+   [
+    "High latency on the WAN link",
+    "network",
+    "it team"
+   ],
+   [
+    "Antivirus turned off on a server",
+    "security",
+    "it alert team"
+   ],
+   [
+    "New admin account was created overnight",
+    "security",
+    "it team"
+   ],
+   [
+    "API key found in public code",
+    "security",
+    "it team"
+   ],
+   [
+    "RAID rebuild has started",
+    "storage",
+    "it team"
+   ],
+   [
+    "Log folder filled the disk",
+    "storage",
+    "it team"
+   ],
+   [
+    "NAS is read-only after a fault",
+    "storage",
+    "it team"
+   ],
+   [
+    "Less than 2 GB free on the data volume",
+    "storage",
+    "it alerts team"
+   ]
+  ]
+ },
+ "mistral:7b-instruct": {
+  "right": 39,
+  "of": 40,
+  "seconds": 3.8,
+  "tokens_in": 4677,
+  "tokens_out": 94,
+  "missed": [
+   [
+    "Firewall dropping traffic on port 443",
+    "network",
+    "security"
+   ]
+  ]
+ }
+}

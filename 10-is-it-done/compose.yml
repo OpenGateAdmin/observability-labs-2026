@@ -1,0 +1,29 @@
+# "Is it done?" lab. Synthetic orders service on two sites. Nothing real.
+name: donelab
+networks: {core: {}, site_a: {}, site_b: {}, mon: {}}
+x-py: &py
+  image: python:3.12-alpine
+  volumes: ["./svc.py:/svc.py:ro"]
+services:
+  db:        {image: "postgres:16-alpine", environment: {POSTGRES_PASSWORD: labonly}, networks: [core]}
+  cache:     {image: "redis:7-alpine", networks: [core]}
+  directory: {image: "redis:7-alpine", command: ["redis-server","--port","389"], networks: [core]}
+  payapi:    {<<: *py, command: ["sh","-c","while true; do [ -f /tmp/stop ] || python /svc.py api; sleep 1; done"], networks: [core]}
+  orders-a:  {<<: *py, command: ["python","/svc.py","app","site-a"], networks: [site_a, core, mon]}
+  fw-b:
+    <<: *py
+    command: ["python","/svc.py","fw","${FWRULES}"]
+  orders-b:  {<<: *py, command: ["python","/svc.py","app","site-b"], networks: [site_b, mon]}
+  hook:      {<<: *py, command: ["python","/svc.py","hook"], volumes: ["./svc.py:/svc.py:ro","./data:/data"], networks: [mon]}
+  prometheus:
+    image: prom/prometheus:v3.13.1
+    command: ["--config.file=/etc/p/prometheus.yml","--storage.tsdb.retention.time=1h"]
+    volumes: ["./${MON}:/etc/p:ro"]
+    networks: [mon]
+    ports: ["19090:9090"]
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    command: ["--config.file=/etc/p/alertmanager.yml"]
+    volumes: ["./${MON}:/etc/p:ro"]
+    networks: [mon]
+    ports: ["19093:9093"]

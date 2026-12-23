@@ -1,0 +1,12 @@
+rule_files: [absent.rules.yaml]
+evaluation_interval: 1m
+tests:
+  - interval: 1m
+    input_series:
+      - series: 'up{job="checkout"}'
+        values: "1x10 _x20"
+    alert_rule_test:
+      - eval_time: 20m
+        alertname: CheckoutMissing
+        exp_alerts:
+          - exp_labels: {job: checkout}

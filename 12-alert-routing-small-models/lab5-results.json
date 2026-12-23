@@ -1,0 +1,195 @@
+{
+ "llama3.2:3b": {
+  "right": 15,
+  "of": 40,
+  "seconds": 11.7,
+  "tokens_in": 2124,
+  "tokens_out": 120,
+  "missed": [
+   [
+    "Switch sw-14 port 7 is down",
+    "network",
+    "security"
+   ],
+   [
+    "Packet loss above 4% between two offices",
+    "network",
+    "security"
+   ],
+   [
+    "VPN tunnel dropped",
+    "network",
+    "security"
+   ],
+   [
+    "Router bgp neighbor lost",
+    "network",
+    "security"
+   ],
+   [
+    "Wi-Fi access point offline on floor 2",
+    "network",
+    "security"
+   ],
+   [
+    "Firewall dropping traffic on port 443",
+    "network",
+    "security"
+   ],
+   [
+    "DNS lookups timing out",
+    "network",
+    "security"
+   ],
+   [
+    "Link to the internet provider is flapping",
+    "network",
+    "security"
+   ],
+   [
+    "High latency on the WAN link",
+    "network",
+    "security"
+   ],
+   [
+    "Switch fan failure",
+    "network",
+    "security"
+   ],
+   [
+    "SQL query running for 40 minutes",
+    "database",
+    "security"
+   ],
+   [
+    "Replication lag is 12 minutes",
+    "database",
+    "security"
+   ],
+   [
+    "Deadlocks on the orders table",
+    "database",
+    "security"
+   ],
+   [
+    "Backup of the customer database failed",
+    "database",
+    "security"
+   ],
+   [
+    "Table index is corrupted",
+    "database",
+    "security"
+   ],
+   [
+    "Transaction log is full",
+    "database",
+    "security"
+   ],
+   [
+    "Postgres is refusing new connections",
+    "database",
+    "security"
+   ],
+   [
+    "Slow queries on the reports table",
+    "database",
+    "security"
+   ],
+   [
+    "Disk C is 95% full",
+    "storage",
+    "network"
+   ],
+   [
+    "File share is out of space",
+    "storage",
+    "security"
+   ],
+   [
+    "SAN controller is offline",
+    "storage",
+    "security"
+   ],
+   [
+    "Log folder filled the disk",
+    "storage",
+    "security"
+   ],
+   [
+    "Backup drive is full",
+    "storage",
+    "security"
+   ],
+   [
+    "Disk read errors on volume 3",
+    "storage",
+    "security"
+   ],
+   [
+    "NAS is read-only after a fault",
+    "storage",
+    "security"
+   ]
+  ]
+ },
+ "mistral:7b-instruct": {
+  "right": 30,
+  "of": 40,
+  "seconds": 3.8,
+  "tokens_in": 1357,
+  "tokens_out": 86,
+  "missed": [
+   [
+    "Firewall dropping traffic on port 443",
+    "network",
+    "security"
+   ],
+   [
+    "SQL query running for 40 minutes",
+    "database",
+    "security"
+   ],
+   [
+    "Replication lag is 12 minutes",
+    "database",
+    "security"
+   ],
+   [
+    "Deadlocks on the orders table",
+    "database",
+    "security"
+   ],
+   [
+    "Backup of the customer database failed",
+    "database",
+    "security"
+   ],
+   [
+    "Transaction log is full",
+    "database",
+    "security"
+   ],
+   [
+    "Postgres is refusing new connections",
+    "database",
+    "security"
+   ],
+   [
+    "SAN controller is offline",
+    "storage",
+    "security"
+   ],
+   [
+    "RAID rebuild has started",
+    "storage",
+    "network"
+   ],
+   [
+    "NAS is read-only after a fault",
+    "storage",
+    "network"
+   ]
+  ]
+ }
+}

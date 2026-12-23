@@ -1,0 +1,14 @@
+receivers:
+  otlp:
+    protocols:
+      http: {endpoint: 0.0.0.0:4318, max_request_body_size: 50000000}
+processors:
+  memory_limiter: {check_interval: 100ms, limit_mib: 140, spike_limit_mib: 40}
+exporters:
+  otlphttp:
+    endpoint: http://backend:4318
+    sending_queue: {queue_size: 100000}
+    retry_on_failure: {enabled: true, max_elapsed_time: 0s}
+service:
+  pipelines:
+    traces: {receivers: [otlp], processors: [memory_limiter], exporters: [otlphttp]}

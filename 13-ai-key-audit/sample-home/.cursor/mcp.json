@@ -1,0 +1,1 @@
+{"mcpServers":{"database":{"command":"uvx","args":["pg-mcp"],"env":{"DB_PASSWORD":"sample-not-a-real-password"}},"old-test":{"command":"node","args":["t.js"],"env":{"CLOUD_SECRET":"sample-not-a-real-secret"}}}}

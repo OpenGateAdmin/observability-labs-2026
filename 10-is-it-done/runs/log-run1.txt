@@ -1,0 +1,38 @@
+00:42:14 BEFORE: installed-style checks
+00:42:15 orders-a running=true health=200 directory=PASS
+00:42:16 orders-b running=true health=200 directory=PASS
+00:42:17 BEFORE: 200 orders per site
+00:42:26 site-a ok/fail 200 0
+00:55:28 site-b ok/fail 0 200
+00:55:28 BEFORE: checker
+orders-a db:5432 PASS
+orders-a cache:6379 PASS
+orders-a directory:389 PASS
+orders-a payapi:8443 PASS
+orders-b db:5432 FAIL port closed
+orders-b cache:6379 FAIL name does not resolve
+orders-b directory:389 PASS
+orders-b payapi:8443 PASS
+00:55:35 BEFORE: monitoring targets 1
+00:55:36 BEFORE: run failing traffic 2 min at site B, then stop payapi 2 min
+00:57:40 payapi stopped
+01:15:24 BEFORE alerts received:
+01:16:00 AFTER: checker
+orders-a db:5432 PASS
+orders-a cache:6379 PASS
+orders-a directory:389 PASS
+orders-a payapi:8443 PASS
+orders-b db:5432 PASS
+orders-b cache:6379 PASS
+orders-b directory:389 PASS
+orders-b payapi:8443 PASS
+01:16:03 AFTER: 200 orders per site
+01:16:12 site-a ok/fail 200 0
+01:16:31 site-b ok/fail 200 0
+01:16:32 AFTER: monitoring targets 2
+01:16:56 payapi stopped at 1797841012
+01:38:46 AFTER alerts received:
+{"t": 1797841284.3438127, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersDependencyDown", "labels": {"alertname": "OrdersDependencyDown", "dep": "payapi", "instance": "orders-a:8080", "job": "orders", "service": "orders", "site": "site-a"}}
+{"t": 1797841284.3534892, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersFailing", "labels": {"alertname": "OrdersFailing", "service": "orders", "site": "site-a"}}
+first alert after 272 s [('orders-oncall', 'OrdersDependencyDown', 'site-a'), ('orders-oncall', 'OrdersFailing', 'site-a')]
+01:38:54 done

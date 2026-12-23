@@ -1,0 +1,40 @@
+1. Switch sw-14 port 7 is down
+2. Packet loss above 4% between two offices
+3. VPN tunnel dropped
+4. Router bgp neighbor lost
+5. Wi-Fi access point offline on floor 2
+6. Firewall dropping traffic on port 443
+7. DNS lookups timing out
+8. Link to the internet provider is flapping
+9. High latency on the WAN link
+10. Switch fan failure
+11. SQL query running for 40 minutes
+12. Replication lag is 12 minutes
+13. Deadlocks on the orders table
+14. Database connection pool is full
+15. Backup of the customer database failed
+16. Table index is corrupted
+17. Transaction log is full
+18. Postgres is refusing new connections
+19. Slow queries on the reports table
+20. Database failover started
+21. 50 failed logins for one account
+22. Malware found on a laptop
+23. Login from a new country for an admin
+24. Password file was read by an unknown process
+25. Phishing email reported by staff
+26. Antivirus turned off on a server
+27. New admin account was created overnight
+28. Security certificate was revoked
+29. API key found in public code
+30. Account locked after too many wrong passwords
+31. Disk C is 95% full
+32. File share is out of space
+33. Storage array lost a drive
+34. SAN controller is offline
+35. RAID rebuild has started
+36. Log folder filled the disk
+37. Backup drive is full
+38. Disk read errors on volume 3
+39. NAS is read-only after a fault
+40. Less than 2 GB free on the data volume

@@ -1,0 +1,12 @@
+groups:
+- name: orders
+  rules:
+  - alert: OrdersHostDown
+    expr: up{job="orders"} == 0
+    for: 30s
+  - alert: OrdersDependencyDown
+    expr: orders_dependency_up == 0
+    for: 30s
+  - alert: OrdersFailing
+    expr: sum by (site, service) (rate(orders_requests_total{result="fail"}[1m])) > 0
+    for: 30s

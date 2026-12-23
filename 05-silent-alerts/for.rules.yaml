@@ -1,0 +1,9 @@
+groups:
+- name: t
+  rules:
+  - alert: SlowToPage
+    expr: sum(rate(http_requests_total{code="500"}[1m])) / sum(rate(http_requests_total[1m])) > 0.05
+    for: 5m
+  - alert: Faster
+    expr: sum(rate(http_requests_total{code="500"}[1m])) / sum(rate(http_requests_total[1m])) > 0.05
+    for: 1m

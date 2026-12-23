@@ -1,0 +1,40 @@
+01:40:03 BEFORE: installed-style checks
+01:40:04 orders-a running=true health=200 directory=PASS
+01:40:05 orders-b running=true health=200 directory=PASS
+01:40:06 BEFORE: 50 orders per site
+01:40:08 site-a ok/fail 50 0
+01:43:25 site-b ok/fail 0 50
+01:43:25 BEFORE: checker
+orders-a db:5432 PASS
+orders-a cache:6379 PASS
+orders-a directory:389 PASS
+orders-a payapi:8443 PASS
+orders-b db:5432 FAIL port closed
+orders-b cache:6379 FAIL name does not resolve
+orders-b directory:389 PASS
+orders-b payapi:8443 PASS
+01:43:32 BEFORE: monitoring targets 1
+01:43:32 BEFORE: run failing traffic 2 min at site B, then stop payapi 2 min
+01:45:33 payapi stopped
+02:01:42 BEFORE alerts received:
+02:02:16 AFTER: checker
+orders-a db:5432 PASS
+orders-a cache:6379 PASS
+orders-a directory:389 PASS
+orders-a payapi:8443 PASS
+orders-b db:5432 PASS
+orders-b cache:6379 PASS
+orders-b directory:389 PASS
+orders-b payapi:8443 PASS
+02:02:19 AFTER: 50 orders per site
+02:02:22 site-a ok/fail 50 0
+02:02:27 site-b ok/fail 50 0
+02:02:27 AFTER: monitoring targets 2
+02:02:48 payapi stopped at 1797843767
+02:05:39 AFTER alerts received:
+{"t": 1797843809.4716396, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersDependencyDown", "labels": {"alertname": "OrdersDependencyDown", "dep": "payapi", "instance": "orders-a:8080", "job": "orders", "service": "orders", "site": "site-a"}}
+{"t": 1797843809.4823735, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersDependencyDown", "labels": {"alertname": "OrdersDependencyDown", "dep": "payapi", "instance": "orders-b:8080", "job": "orders", "service": "orders", "site": "site-b"}}
+{"t": 1797843809.4943762, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersFailing", "labels": {"alertname": "OrdersFailing", "service": "orders", "site": "site-a"}}
+{"t": 1797843809.5026069, "receiver": "orders-oncall", "status": "firing", "alert": "OrdersFailing", "labels": {"alertname": "OrdersFailing", "service": "orders", "site": "site-b"}}
+first alert after 42 s [('orders-oncall', 'OrdersDependencyDown', 'site-a'), ('orders-oncall', 'OrdersDependencyDown', 'site-b'), ('orders-oncall', 'OrdersFailing', 'site-a'), ('orders-oncall', 'OrdersFailing', 'site-b')]
+02:05:49 done

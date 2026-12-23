@@ -1,0 +1,6 @@
+services:
+  fw-b:
+    networks:
+      core: {}
+      site_b:
+        aliases: [db,cache,directory,payapi]

@@ -1,0 +1,3 @@
+import json,subprocess,re
+q='For each alert, which team should get it: network, database, security or storage? Reply with one line per alert: number, then team.\n'+open('alerts.txt').read();T=json.load(open('answers.json'))
+r=subprocess.run(['claude','-p','--model','claude-haiku-4-5' if 0 else 'haiku','--tools','','--strict-mcp-config','--no-session-persistence'],input=q,capture_output=True,text=True,shell=True);g=dict(re.findall(r'(\d+)[.:,)\s]+\**(network|database|security|storage)',r.stdout.lower()));print('large hosted model right',sum(g.get(str(i+1))==t for i,t in enumerate(T)),'of',len(T),'answers',len(g),[ (i+1,t,g.get(str(i+1))) for i,t in enumerate(T) if g.get(str(i+1))!=t],r.stderr[:300])

@@ -1,0 +1,7 @@
+receivers: {otlp: {protocols: {http: {endpoint: 0.0.0.0:4318}}}}
+processors:
+  filter/health:
+    error_mode: ignore
+    traces: {span: ['attributes["url.path"] == "/healthz"']}
+exporters: {debug: {verbosity: normal}}
+service: {pipelines: {traces: {receivers: [otlp], processors: [filter/health], exporters: [debug]}}}

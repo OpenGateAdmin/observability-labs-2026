@@ -1,0 +1,13 @@
+# Written for this repo on December 22, 2026: the same 2-minute outage as for.test.yaml,
+# checked against the "Faster" rule (for: 1m). Errors start in the sample at 615s.
+rule_files: [for.rules.yaml]
+evaluation_interval: 15s
+tests:
+- interval: 15s
+  input_series:
+  - {series: 'http_requests_total{code="200"}', values: '0+1500x40 60000x8 60000+1500x60'}
+  - {series: 'http_requests_total{code="500"}', values: '0x40 1500+1500x7 12000x60'}
+  alert_rule_test:
+  - {eval_time: 660s, alertname: Faster, exp_alerts: []}
+  - {eval_time: 675s, alertname: Faster, exp_alerts: [{}]}
+  - {eval_time: 900s, alertname: Faster, exp_alerts: []}

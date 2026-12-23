@@ -1,0 +1,7 @@
+receivers: {otlp: {protocols: {http: {endpoint: 0.0.0.0:4318}}}}
+exporters:
+  otlphttp:
+    endpoint: http://backend:4318
+    sending_queue:
+      batch: {flush_timeout: 200ms, min_size: 8192, max_size: 10000, sizer: items}
+service: {pipelines: {traces: {receivers: [otlp], exporters: [otlphttp]}}}

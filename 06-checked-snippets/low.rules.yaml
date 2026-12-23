@@ -1,0 +1,14 @@
+groups:
+- name: g
+  rules:
+  - alert: Low
+    expr: |
+      (
+        sum(rate(http_errors_total[5m]))
+        / sum(rate(http_requests_total[5m]))
+      ) > 0.05
+      and
+      sum(increase(http_requests_total[5m])) > 50
+  - alert: Watchdog
+    expr: vector(1)
+    labels: {severity: none}

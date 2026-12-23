@@ -1,0 +1,32 @@
+extensions:
+  file_storage:
+    directory: /tmp/q
+    create_directory: true
+receivers: {otlp: {protocols: {grpc: {}}}}
+processors:
+  transform/rename:
+    error_mode: ignore
+    trace_statements:
+      - set(span.attributes["http.request.method"], span.attributes["http.method"]) where span.attributes["http.method"] != nil
+      - delete_key(span.attributes, "http.method")
+  transform/redact:
+    error_mode: ignore
+    trace_statements:
+      - replace_all_patterns(span.attributes, "value", "[\\w.+-]+@[\\w-]+\\.[\\w.]+", "[email removed]")
+      - delete_key(span.attributes, "user.ssn")
+exporters:
+  otlp/a:
+    endpoint: backend:4317
+    sending_queue:
+      enabled: true
+      batch:
+        flush_timeout: 200ms
+        min_size: 8192
+  otlp/b:
+    endpoint: backend:4317
+    sending_queue:
+      storage: file_storage
+service:
+  extensions: [file_storage]
+  pipelines:
+    traces: {receivers: [otlp], processors: [transform/rename, transform/redact], exporters: [otlp/a, otlp/b]}

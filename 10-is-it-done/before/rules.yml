@@ -1,0 +1,6 @@
+groups:
+- name: orders
+  rules:
+  - alert: OrdersHostDown
+    expr: up{job="orders"} == 0
+    for: 30s

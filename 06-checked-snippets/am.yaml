@@ -1,0 +1,11 @@
+route:
+  receiver: default
+  routes:
+    - matchers: [alertname="Watchdog"]
+      receiver: outside-check
+      group_wait: 0s
+      repeat_interval: 5m
+receivers:
+- name: default
+- name: outside-check
+  webhook_configs: [{url: 'https://example.com/x'}]

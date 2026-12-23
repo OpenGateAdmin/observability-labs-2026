@@ -1,0 +1,6 @@
+route: {receiver: infra-email, group_wait: 5s, group_interval: 10s, repeat_interval: 1h}
+receivers:
+- name: infra-email
+  webhook_configs: [{url: "http://hook:9095/infra-email"}]
+- name: orders-oncall
+  webhook_configs: [{url: "http://hook:9095/orders-oncall"}]

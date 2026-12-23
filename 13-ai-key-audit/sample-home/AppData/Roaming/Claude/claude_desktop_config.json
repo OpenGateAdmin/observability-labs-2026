@@ -1,0 +1,1 @@
+{"mcpServers":{"monitoring":{"command":"node","args":["mon.js"],"env":{"MONITOR_API_KEY":"sample-not-a-real-key","REGION":"us"}},"files":{"command":"npx","args":["files","C:/demo"]},"tickets":{"command":"node","args":["tix.js"],"env":{"TICKET_TOKEN":"${TICKET_TOKEN}"}}}}

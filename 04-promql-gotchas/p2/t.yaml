@@ -1,0 +1,18 @@
+rule_files: [r.yaml]
+evaluation_interval: 15s
+tests:
+- interval: 15s
+  input_series:
+  - {series: 'http_requests_total{code="200"}', values: '0x19 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9 9 9 9x20'}
+  - {series: 'http_requests_total{code="500"}', values: '0x29 1x40'}
+  alert_rule_test:
+  - {eval_time: 10m, alertname: HighErrors, exp_alerts: [{}]}
+  - {eval_time: 10m, alertname: HighErrorsMin, exp_alerts: []}
+  - {eval_time: 10m, alertname: Watchdog, exp_alerts: [{}]}
+- interval: 15s
+  input_series:
+  - {series: 'http_requests_total{code="200"}', values: '0+900x60'}
+  - {series: 'http_requests_total{code="500"}', values: '0+100x60'}
+  alert_rule_test:
+  - {eval_time: 10m, alertname: HighErrors, exp_alerts: [{}]}
+  - {eval_time: 10m, alertname: HighErrorsMin, exp_alerts: [{}]}

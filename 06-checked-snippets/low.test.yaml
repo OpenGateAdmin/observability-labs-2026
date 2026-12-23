@@ -1,0 +1,16 @@
+rule_files: [low.rules.yaml]
+evaluation_interval: 1m
+tests:
+- interval: 1m
+  input_series:
+  - {series: 'http_errors_total', values: '0+0.2x20'}
+  - {series: 'http_requests_total', values: '0+2x20'}
+  alert_rule_test:
+  - {eval_time: 10m, alertname: Low, exp_alerts: []}
+  - {eval_time: 10m, alertname: Watchdog, exp_alerts: [{exp_labels: {severity: none}}]}
+- interval: 1m
+  input_series:
+  - {series: 'http_errors_total', values: '0+20x20'}
+  - {series: 'http_requests_total', values: '0+100x20'}
+  alert_rule_test:
+  - {eval_time: 10m, alertname: Low, exp_alerts: [{exp_labels: {}}]}

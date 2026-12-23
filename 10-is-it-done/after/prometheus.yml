@@ -1,0 +1,6 @@
+global: {scrape_interval: 5s, evaluation_interval: 5s}
+alerting: {alertmanagers: [{static_configs: [{targets: ["alertmanager:9093"]}]}]}
+rule_files: ["/etc/p/rules.yml"]
+scrape_configs:
+  - job_name: orders
+    static_configs: [{targets: ["orders-a:8080","orders-b:8080"], labels: {service: orders}}]

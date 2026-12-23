@@ -1,0 +1,21 @@
+rule_files: [absent.rules.yaml]
+evaluation_interval: 30s
+tests:
+- name: series vanish at 10m
+  interval: 30s
+  input_series:
+  - {series: 'http_requests_total{job="checkout"}', values: '0+300x20 stale'}
+  - {series: 'up{job="checkout"}', values: '1x20 stale'}
+  alert_rule_test:
+  - {eval_time: 20m, alertname: TrafficDropped, exp_alerts: []}
+  - {eval_time: 20m, alertname: CheckoutDown, exp_alerts: []}
+  - {eval_time: 20m, alertname: CheckoutMissing, exp_alerts: [{exp_labels: {job: checkout}}]}
+- name: target still listed but down
+  interval: 30s
+  input_series:
+  - {series: 'http_requests_total{job="checkout"}', values: '0+300x20 stale'}
+  - {series: 'up{job="checkout"}', values: '1x20 0x40'}
+  alert_rule_test:
+  - {eval_time: 20m, alertname: TrafficDropped, exp_alerts: []}
+  - {eval_time: 20m, alertname: CheckoutDown, exp_alerts: [{exp_labels: {job: checkout}}]}
+  - {eval_time: 20m, alertname: CheckoutMissing, exp_alerts: []}

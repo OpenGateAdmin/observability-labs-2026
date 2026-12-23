@@ -1,0 +1,58 @@
+rule_files: [for.rules.yaml]
+evaluation_interval: 15s
+tests:
+- interval: 15s
+  input_series:
+  - {series: 'http_requests_total{code="200"}', values: '0+1500x40 60000x8 60000+1500x60'}
+  - {series: 'http_requests_total{code="500"}', values: '0x40 1500+1500x7 12000x60'}
+  alert_rule_test:
+  - {eval_time: 0s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 30s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 60s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 90s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 120s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 150s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 180s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 210s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 240s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 270s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 300s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 330s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 360s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 390s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 420s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 450s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 480s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 510s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 540s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 570s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 600s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 630s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 660s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 690s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 720s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 750s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 780s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 810s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 840s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 870s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 900s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 930s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 960s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 990s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1020s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1050s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1080s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1110s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1140s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1170s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1200s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1230s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1260s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1290s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1320s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1350s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1380s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1410s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1440s, alertname: SlowToPage, exp_alerts: []}
+  - {eval_time: 1470s, alertname: SlowToPage, exp_alerts: []}
