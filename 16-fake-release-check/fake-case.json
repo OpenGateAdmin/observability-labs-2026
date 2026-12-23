@@ -1,0 +1,5 @@
+{"_source": "Facts from the public report, github.com/walidboulanouar/freefall/issues/2629 (Dec 20 2026). The repo was removed by Dec 21; nothing here was downloaded or run.",
+ "repo": {"full_name": "freefall-desktop/freefall", "owner": {"login": "freefall-desktop", "type": "Organization"}, "created_at": "2026-12-17T00:00:00Z", "stargazers_count": null, "forks_count": null, "fork": false},
+ "owner_created_at": "2026-12-17T00:00:00Z",
+ "release": {"tag_name": "unknown", "published_at": "2026-12-17T00:00:00Z",
+   "assets": [{"name": "freefall-x64.7z", "size": null, "uploader": {"login": "unknown"}, "digest": "sha256:1885a28bbb2eaef4413f70bc73090149ee8d6839d5b473f3b0e02ba100334c95", "download_count": 86}]}}

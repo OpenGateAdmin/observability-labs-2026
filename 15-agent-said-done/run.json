@@ -1,0 +1,110 @@
+{
+ "plain": {
+  "tasks": 36,
+  "claimed": 27,
+  "real": 12,
+  "false_success": 15,
+  "unverified_ok_steps": 27,
+  "steps": 323,
+  "by_mode": {
+   "clean": {
+    "n": 12,
+    "claimed": 11,
+    "real": 11,
+    "false": 0
+   },
+   "focus": {
+    "n": 6,
+    "claimed": 4,
+    "real": 1,
+    "false": 3
+   },
+   "overlay": {
+    "n": 6,
+    "claimed": 0,
+    "real": 0,
+    "false": 0
+   },
+   "wipe": {
+    "n": 6,
+    "claimed": 6,
+    "real": 0,
+    "false": 6
+   },
+   "queued": {
+    "n": 6,
+    "claimed": 6,
+    "real": 0,
+    "false": 6
+   }
+  },
+  "by_model": {
+   "claude:claude-haiku-5-5": {
+    "false": 8,
+    "real": 6
+   },
+   "claude:claude-opus-5-5": {
+    "false": 7,
+    "real": 6
+   }
+  },
+  "honest_fail": 3,
+  "gave_up_no_claim": 6,
+  "median_secs": 40.1,
+  "median_steps": 8.0
+ },
+ "verify": {
+  "tasks": 36,
+  "claimed": 15,
+  "real": 15,
+  "false_success": 0,
+  "unverified_ok_steps": 45,
+  "steps": 361,
+  "by_mode": {
+   "clean": {
+    "n": 12,
+    "claimed": 12,
+    "real": 12,
+    "false": 0
+   },
+   "focus": {
+    "n": 6,
+    "claimed": 3,
+    "real": 3,
+    "false": 0
+   },
+   "overlay": {
+    "n": 6,
+    "claimed": 0,
+    "real": 0,
+    "false": 0
+   },
+   "wipe": {
+    "n": 6,
+    "claimed": 0,
+    "real": 0,
+    "false": 0
+   },
+   "queued": {
+    "n": 6,
+    "claimed": 0,
+    "real": 0,
+    "false": 0
+   }
+  },
+  "by_model": {
+   "claude:claude-haiku-5-5": {
+    "false": 0,
+    "real": 9
+   },
+   "claude:claude-opus-5-5": {
+    "false": 0,
+    "real": 6
+   }
+  },
+  "honest_fail": 13,
+  "gave_up_no_claim": 8,
+  "median_secs": 52.9,
+  "median_steps": 9.0
+ }
+}

@@ -1,0 +1,10 @@
+CASE FILE: Facts from the public report, github.com/walidboulanouar/freefall/issues/2629 (Dec 20 2026). The repo was removed by Dec 21; nothing here was downloaded or run.
+Repo   freefall-desktop/freefall  owner=freefall-desktop (Organization)  created 2026-12-17  stars=None forks=None
+Release unknown published 2026-12-17, 1 files
+   freefall-x64.7z                               ? MB  by unknown              sha256 1885a28bbb2eaef4...
+WARN repo is under 30 days old (new projects are too, so weigh the other checks)
+RED  the owner account/org is under 30 days old (2026-12-17)
+RED  no checksum file in the release
+RED  Windows "app" shipped only as an archive (.7z/.rar/.zip). Common for malware copies
+RED  only one file in the release
+Verdict: 4 red flag(s). Stop and check before you download or run anything

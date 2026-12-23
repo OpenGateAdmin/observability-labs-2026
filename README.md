@@ -26,6 +26,8 @@ The results below are from one run on a laptop in December 2026. They show what 
 | [12-alert-routing-small-models](12-alert-routing-small-models) | Small local models sorting 40 alerts to 4 teams, short prompt vs clearer prompt | January 2027 AI videos | `bash run.sh` | Python 3.12.13, ollama 0.6.5; llama3.2:3b, mistral:7b-instruct |
 | [13-ai-key-audit](13-ai-key-audit) | Which AI tool connections on a computer hold keys in plain text (prints names, never values) | January 2027 AI video: "Who holds the keys to your AI?" | `bash run.sh` | Python 3 (standard library only) |
 | [14-ai-on-call](14-ai-on-call) | 126 AI incident briefs: clean vs noisy alerts vs data that can't prove the cause; cause and owner scored by script | Long video: "Where AI Actually Helps On Call" (February 2027) | `bash run.sh` | Claude Code CLI; Claude Haiku 5.5, Claude Opus 5.5; Python 3.13 |
+| [15-agent-said-done](15-agent-said-done) | A mouse-and-keyboard agent opens a helpdesk ticket 72 times: plain tools ("ok when sent") vs read-back checks; 15 false successes vs 0, every step traced | Long video: "Your AI Agent Says 'Done.' It Did Nothing." (December 26, 2026) | `bash run.sh` | Claude Code CLI; Claude Haiku 5.5, Claude Opus 5.5; Playwright 1.66.1, Flask 3.1.3, OpenTelemetry SDK 1.46.2, Jaeger 2.5.0 |
+| [16-fake-release-check](16-fake-release-check) | 4 checks and a script that flags a look-alike GitHub release (the fake Freefall repo: 4 red flags; the real one: looks real) | Long video: "The Fake Freefall Repo: Spot a Malware Clone in 2 Minutes" (December 27, 2026) | `python check_release.py OWNER/REPO` | Python 3 (standard library only) |
 
 Each lab folder has its own README with the steps and the result recorded at the time.
 
